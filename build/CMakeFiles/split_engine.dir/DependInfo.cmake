@@ -9,6 +9,7 @@ set(CMAKE_DEPENDS_LANGUAGES
 # The set of dependency files which are needed:
 set(CMAKE_DEPENDS_DEPENDENCY_FILES
   "/home/user/smart-split/src/ExpenseCalculator.cpp" "CMakeFiles/split_engine.dir/src/ExpenseCalculator.cpp.o" "gcc" "CMakeFiles/split_engine.dir/src/ExpenseCalculator.cpp.o.d"
+  "/home/user/smart-split/src/SettlementCalculator.cpp" "CMakeFiles/split_engine.dir/src/SettlementCalculator.cpp.o" "gcc" "CMakeFiles/split_engine.dir/src/SettlementCalculator.cpp.o.d"
   "/home/user/smart-split/src/main.cpp" "CMakeFiles/split_engine.dir/src/main.cpp.o" "gcc" "CMakeFiles/split_engine.dir/src/main.cpp.o.d"
   )
 

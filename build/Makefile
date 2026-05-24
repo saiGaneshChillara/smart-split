@@ -153,6 +153,30 @@ src/ExpenseCalculator.cpp.s:
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/split_engine.dir/build.make CMakeFiles/split_engine.dir/src/ExpenseCalculator.cpp.s
 .PHONY : src/ExpenseCalculator.cpp.s
 
+src/SettlementCalculator.o: src/SettlementCalculator.cpp.o
+.PHONY : src/SettlementCalculator.o
+
+# target to build an object file
+src/SettlementCalculator.cpp.o:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/split_engine.dir/build.make CMakeFiles/split_engine.dir/src/SettlementCalculator.cpp.o
+.PHONY : src/SettlementCalculator.cpp.o
+
+src/SettlementCalculator.i: src/SettlementCalculator.cpp.i
+.PHONY : src/SettlementCalculator.i
+
+# target to preprocess a source file
+src/SettlementCalculator.cpp.i:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/split_engine.dir/build.make CMakeFiles/split_engine.dir/src/SettlementCalculator.cpp.i
+.PHONY : src/SettlementCalculator.cpp.i
+
+src/SettlementCalculator.s: src/SettlementCalculator.cpp.s
+.PHONY : src/SettlementCalculator.s
+
+# target to generate assembly for a file
+src/SettlementCalculator.cpp.s:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/split_engine.dir/build.make CMakeFiles/split_engine.dir/src/SettlementCalculator.cpp.s
+.PHONY : src/SettlementCalculator.cpp.s
+
 src/main.o: src/main.cpp.o
 .PHONY : src/main.o
 
@@ -189,6 +213,9 @@ help:
 	@echo "... src/ExpenseCalculator.o"
 	@echo "... src/ExpenseCalculator.i"
 	@echo "... src/ExpenseCalculator.s"
+	@echo "... src/SettlementCalculator.o"
+	@echo "... src/SettlementCalculator.i"
+	@echo "... src/SettlementCalculator.s"
 	@echo "... src/main.o"
 	@echo "... src/main.i"
 	@echo "... src/main.s"

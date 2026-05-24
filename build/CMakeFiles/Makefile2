@@ -81,12 +81,12 @@ clean: CMakeFiles/split_engine.dir/clean
 CMakeFiles/split_engine.dir/all:
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/split_engine.dir/build.make CMakeFiles/split_engine.dir/depend
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/split_engine.dir/build.make CMakeFiles/split_engine.dir/build
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --progress-dir=/home/user/smart-split/build/CMakeFiles --progress-num=1,2,3 "Built target split_engine"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --progress-dir=/home/user/smart-split/build/CMakeFiles --progress-num=1,2,3,4 "Built target split_engine"
 .PHONY : CMakeFiles/split_engine.dir/all
 
 # Build rule for subdir invocation for target.
 CMakeFiles/split_engine.dir/rule: cmake_check_build_system
-	$(CMAKE_COMMAND) -E cmake_progress_start /home/user/smart-split/build/CMakeFiles 3
+	$(CMAKE_COMMAND) -E cmake_progress_start /home/user/smart-split/build/CMakeFiles 4
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 CMakeFiles/split_engine.dir/all
 	$(CMAKE_COMMAND) -E cmake_progress_start /home/user/smart-split/build/CMakeFiles 0
 .PHONY : CMakeFiles/split_engine.dir/rule

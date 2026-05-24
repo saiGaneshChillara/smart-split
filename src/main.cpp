@@ -1,4 +1,5 @@
 #include "ExpenseCalculator.h"
+#include "SettlementCalculator.h"
 #include <iostream>
 
 int main() {
@@ -44,6 +45,20 @@ int main() {
             << balance.userId
             << " : "
             << balance.amountInPaise / 100.0
+            << "\n";
+    }
+
+    SettlementCalculator settlementCalculator;
+
+    auto settlements = settlementCalculator.simplify(balances);
+
+    for (const auto& settlement: settlements) {
+        std::cout 
+            << settlement.fromUser
+            << " pays "
+            << settlement.toUser
+            << " : "
+            << settlement.amountInPaise / 100.0
             << "\n";
     }
 

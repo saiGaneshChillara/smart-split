@@ -11,4 +11,5 @@ add_executable(
 
     src/main.cpp
     src/ExpenseCalculator.cpp
+    src/SettlementCalculator.cpp
 )
