@@ -20,6 +20,11 @@ std::vector<Balance> ExpenseCalculator::calculate(
         balanacesMap[contribution.userId] += contribution.amountPaidInPaise;
     }
 
+    for (const auto& settlement : expense.settlements) {
+        balanacesMap[settlement.fromUser] += settlement.amountInPaise;
+        balanacesMap[settlement.toUser] -= settlement.amountInPaise;
+    }
+
     std::vector<Balance> balances;
 
     for (const auto& entry : balanacesMap) {

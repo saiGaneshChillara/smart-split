@@ -23,10 +23,15 @@ int main() {
     sharedCharges.participants = { "A", "B", "C", "D" };
     sharedCharges.amountInPaise = 40000;
 
-    PaymentContribution payment;
+    PaymentContribution payment1;
 
-    payment.userId = "A";
-    payment.amountPaidInPaise = 90000;
+    payment1.userId = "A";
+    payment1.amountPaidInPaise = 50000;
+
+    PaymentContribution payment2;
+
+    payment2.userId = "B";
+    payment2.amountPaidInPaise = 40000;
 
     Expense expense;
 
@@ -34,7 +39,15 @@ int main() {
     expense.items.push_back(chickenStarter);
     expense.items.push_back(sharedCharges);
     
-    expense.contributions.push_back(payment);
+    expense.contributions.push_back(payment1);
+    expense.contributions.push_back(payment2);
+
+    Settlement st;
+    st.fromUser = "C";
+    st.toUser = "A";
+    st.amountInPaise = 20000;
+
+    expense.settlements.push_back(st);
 
     ExpenseCalculator calculator;
 

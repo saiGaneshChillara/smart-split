@@ -7,6 +7,7 @@ CMakeFiles/split_engine.dir/src/ExpenseCalculator.cpp.o: /home/user/smart-split/
   /home/user/smart-split/include/ExpenseCalculator.h \
   /home/user/smart-split/include/ExpenseItem.h \
   /home/user/smart-split/include/PaymentContribution.h \
+  /home/user/smart-split/include/Settlement.h \
   /nix/store/dc9s2cqvwslmx5lsfidnn60v9af044zw-glibc-2.40-66-dev/include/alloca.h \
   /nix/store/dc9s2cqvwslmx5lsfidnn60v9af044zw-glibc-2.40-66-dev/include/asm-generic/errno-base.h \
   /nix/store/dc9s2cqvwslmx5lsfidnn60v9af044zw-glibc-2.40-66-dev/include/asm-generic/errno.h \
@@ -703,15 +704,11 @@ CMakeFiles/split_engine.dir/src/main.cpp.o: /home/user/smart-split/src/main.cpp 
 
 /nix/store/hx59pzhi1x2mfm1yjyg8rf3c9swa4nph-gcc-13.3.0/include/c++/13.3.0/bits/locale_facets.h:
 
+/nix/store/hx59pzhi1x2mfm1yjyg8rf3c9swa4nph-gcc-13.3.0/include/c++/13.3.0/bits/locale_classes.h:
+
 /nix/store/dc9s2cqvwslmx5lsfidnn60v9af044zw-glibc-2.40-66-dev/include/bits/types/clockid_t.h:
 
 /nix/store/dc9s2cqvwslmx5lsfidnn60v9af044zw-glibc-2.40-66-dev/include/bits/stdio_lim.h:
-
-/home/user/smart-split/include/Settlement.h:
-
-/nix/store/hx59pzhi1x2mfm1yjyg8rf3c9swa4nph-gcc-13.3.0/include/c++/13.3.0/typeinfo:
-
-/nix/store/dc9s2cqvwslmx5lsfidnn60v9af044zw-glibc-2.40-66-dev/include/bits/timesize.h:
 
 /nix/store/dc9s2cqvwslmx5lsfidnn60v9af044zw-glibc-2.40-66-dev/include/bits/stdlib-float.h:
 
@@ -745,9 +742,9 @@ CMakeFiles/split_engine.dir/src/main.cpp.o: /home/user/smart-split/src/main.cpp 
 
 /nix/store/dc9s2cqvwslmx5lsfidnn60v9af044zw-glibc-2.40-66-dev/include/bits/types/FILE.h:
 
-/nix/store/dc9s2cqvwslmx5lsfidnn60v9af044zw-glibc-2.40-66-dev/include/bits/cpu-set.h:
-
 /nix/store/dc9s2cqvwslmx5lsfidnn60v9af044zw-glibc-2.40-66-dev/include/asm-generic/errno.h:
+
+/nix/store/dc9s2cqvwslmx5lsfidnn60v9af044zw-glibc-2.40-66-dev/include/bits/cpu-set.h:
 
 /nix/store/hx59pzhi1x2mfm1yjyg8rf3c9swa4nph-gcc-13.3.0/include/c++/13.3.0/bits/stl_bvector.h:
 
@@ -779,21 +776,17 @@ CMakeFiles/split_engine.dir/src/main.cpp.o: /home/user/smart-split/src/main.cpp 
 
 /nix/store/dc9s2cqvwslmx5lsfidnn60v9af044zw-glibc-2.40-66-dev/include/stdio.h:
 
+/nix/store/hx59pzhi1x2mfm1yjyg8rf3c9swa4nph-gcc-13.3.0/include/c++/13.3.0/typeinfo:
+
+/nix/store/dc9s2cqvwslmx5lsfidnn60v9af044zw-glibc-2.40-66-dev/include/bits/timesize.h:
+
+/home/user/smart-split/include/Settlement.h:
+
 /nix/store/dc9s2cqvwslmx5lsfidnn60v9af044zw-glibc-2.40-66-dev/include/bits/libc-header-start.h:
 
 /nix/store/dc9s2cqvwslmx5lsfidnn60v9af044zw-glibc-2.40-66-dev/include/bits/setjmp.h:
 
 /nix/store/hx59pzhi1x2mfm1yjyg8rf3c9swa4nph-gcc-13.3.0/include/c++/13.3.0/bits/basic_ios.h:
-
-/nix/store/hx59pzhi1x2mfm1yjyg8rf3c9swa4nph-gcc-13.3.0/include/c++/13.3.0/ext/string_conversions.h:
-
-/nix/store/dc9s2cqvwslmx5lsfidnn60v9af044zw-glibc-2.40-66-dev/include/sys/types.h:
-
-/nix/store/hx59pzhi1x2mfm1yjyg8rf3c9swa4nph-gcc-13.3.0/include/c++/13.3.0/string:
-
-/nix/store/dc9s2cqvwslmx5lsfidnn60v9af044zw-glibc-2.40-66-dev/include/bits/select.h:
-
-/nix/store/hx59pzhi1x2mfm1yjyg8rf3c9swa4nph-gcc-13.3.0/include/c++/13.3.0/bits/cpp_type_traits.h:
 
 /home/user/smart-split/include/ExpenseCalculator.h:
 
@@ -828,6 +821,16 @@ CMakeFiles/split_engine.dir/src/main.cpp.o: /home/user/smart-split/src/main.cpp 
 /nix/store/dc9s2cqvwslmx5lsfidnn60v9af044zw-glibc-2.40-66-dev/include/time.h:
 
 /nix/store/hx59pzhi1x2mfm1yjyg8rf3c9swa4nph-gcc-13.3.0/include/c++/13.3.0/bits/exception_ptr.h:
+
+/nix/store/hx59pzhi1x2mfm1yjyg8rf3c9swa4nph-gcc-13.3.0/include/c++/13.3.0/ext/string_conversions.h:
+
+/nix/store/dc9s2cqvwslmx5lsfidnn60v9af044zw-glibc-2.40-66-dev/include/sys/types.h:
+
+/nix/store/hx59pzhi1x2mfm1yjyg8rf3c9swa4nph-gcc-13.3.0/include/c++/13.3.0/string:
+
+/nix/store/dc9s2cqvwslmx5lsfidnn60v9af044zw-glibc-2.40-66-dev/include/bits/select.h:
+
+/nix/store/hx59pzhi1x2mfm1yjyg8rf3c9swa4nph-gcc-13.3.0/include/c++/13.3.0/bits/cpp_type_traits.h:
 
 /nix/store/dc9s2cqvwslmx5lsfidnn60v9af044zw-glibc-2.40-66-dev/include/bits/types/cookie_io_functions_t.h:
 
@@ -873,9 +876,9 @@ CMakeFiles/split_engine.dir/src/main.cpp.o: /home/user/smart-split/src/main.cpp 
 
 /nix/store/dc9s2cqvwslmx5lsfidnn60v9af044zw-glibc-2.40-66-dev/include/bits/types/struct_FILE.h:
 
-/nix/store/dc9s2cqvwslmx5lsfidnn60v9af044zw-glibc-2.40-66-dev/include/bits/sched.h:
-
 /nix/store/dc9s2cqvwslmx5lsfidnn60v9af044zw-glibc-2.40-66-dev/include/bits/endianness.h:
+
+/nix/store/dc9s2cqvwslmx5lsfidnn60v9af044zw-glibc-2.40-66-dev/include/bits/sched.h:
 
 /nix/store/dc9s2cqvwslmx5lsfidnn60v9af044zw-glibc-2.40-66-dev/include/bits/types/struct_timeval.h:
 
@@ -1012,5 +1015,3 @@ CMakeFiles/split_engine.dir/src/main.cpp.o: /home/user/smart-split/src/main.cpp 
 /nix/store/hx59pzhi1x2mfm1yjyg8rf3c9swa4nph-gcc-13.3.0/include/c++/13.3.0/bits/invoke.h:
 
 /nix/store/hx59pzhi1x2mfm1yjyg8rf3c9swa4nph-gcc-13.3.0/include/c++/13.3.0/bits/ios_base.h:
-
-/nix/store/hx59pzhi1x2mfm1yjyg8rf3c9swa4nph-gcc-13.3.0/include/c++/13.3.0/bits/locale_classes.h:

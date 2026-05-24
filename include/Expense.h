@@ -4,12 +4,15 @@
 #include <vector>
 #include "ExpenseItem.h"
 #include "PaymentContribution.h"
+#include "Settlement.h"
 
 class Expense {
 public:
     std::vector<ExpenseItem> items;
 
     std::vector<PaymentContribution> contributions;
+
+    std::vector<Settlement> settlements;
 };
 
 #endif
