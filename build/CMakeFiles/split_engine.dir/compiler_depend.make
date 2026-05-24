@@ -219,6 +219,7 @@ CMakeFiles/split_engine.dir/src/main.cpp.o: /home/user/smart-split/src/main.cpp 
   /home/user/smart-split/include/Expense.h \
   /home/user/smart-split/include/ExpenseCalculator.h \
   /home/user/smart-split/include/ExpenseItem.h \
+  /home/user/smart-split/include/PaymentContribution.h \
   /nix/store/dc9s2cqvwslmx5lsfidnn60v9af044zw-glibc-2.40-66-dev/include/alloca.h \
   /nix/store/dc9s2cqvwslmx5lsfidnn60v9af044zw-glibc-2.40-66-dev/include/asm-generic/errno-base.h \
   /nix/store/dc9s2cqvwslmx5lsfidnn60v9af044zw-glibc-2.40-66-dev/include/asm-generic/errno.h \
@@ -489,6 +490,8 @@ CMakeFiles/split_engine.dir/src/main.cpp.o: /home/user/smart-split/src/main.cpp 
 /nix/store/hx59pzhi1x2mfm1yjyg8rf3c9swa4nph-gcc-13.3.0/include/c++/13.3.0/bits/uses_allocator.h:
 
 /nix/store/hx59pzhi1x2mfm1yjyg8rf3c9swa4nph-gcc-13.3.0/include/c++/13.3.0/bits/unordered_map.h:
+
+/home/user/smart-split/include/PaymentContribution.h:
 
 /nix/store/hx59pzhi1x2mfm1yjyg8rf3c9swa4nph-gcc-13.3.0/include/c++/13.3.0/bits/stringfwd.h:
 

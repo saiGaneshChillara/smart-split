@@ -9,9 +9,15 @@ int main() {
 
     vegStarter.participants = {"A", "B"};
 
+    PaymentContribution payment;
+
+    payment.userId = "A";
+    payment.amountPaidInPaise = 20000;
+
     Expense expense;
 
     expense.items.push_back(vegStarter);
+    expense.contributions.push_back(payment);
 
     ExpenseCalculator calculator;
 
@@ -20,7 +26,7 @@ int main() {
     for (const auto& balance: balances) {
         std::cout 
             << balance.userId
-            << " owes "
+            << " : "
             << balance.amountInPaise / 100.0
             << "\n";
     }

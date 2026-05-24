@@ -12,8 +12,12 @@ std::vector<Balance> ExpenseCalculator::calculate(
         long long splitAmount = item.amountInPaise / item.participants.size();
 
         for (const auto& participant : item.participants) {
-            balanacesMap[participant] += splitAmount;
+            balanacesMap[participant] -= splitAmount;
         }
+    }
+
+    for (const auto& contribution : expense.contributions) {
+        balanacesMap[contribution.userId] += contribution.amountPaidInPaise;
     }
 
     std::vector<Balance> balances;
