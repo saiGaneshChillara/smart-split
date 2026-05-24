@@ -1,0 +1,3 @@
+/home/user/smart-split/build/CMakeFiles/split_engine.dir
+/home/user/smart-split/build/CMakeFiles/edit_cache.dir
+/home/user/smart-split/build/CMakeFiles/rebuild_cache.dir
