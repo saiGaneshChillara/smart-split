@@ -3,6 +3,7 @@
 #include "Refund.h"
 #include "PaymentContribution.h"
 #include "Expense.h"
+#include "ValidationException.h"
 #include <iostream>
 
 int main() {
@@ -15,7 +16,7 @@ int main() {
     PaymentContribution payment;
 
     payment.userId = "A";
-    payment.amountPaidInPaise = 400000;
+    payment.amountPaidInPaise = 390000;
 
     Refund refund;
 
@@ -31,33 +32,41 @@ int main() {
 
     ExpenseCalculator calculator;
 
-    auto balances = calculator.calculate(expense);
+    try {
+        auto balances = calculator.calculate(expense);
+        
+        std::cout << "BALANCES\n\n";
 
-    std::cout << "BALANCES\n\n";
+        for (const auto& balance: balances) {
+            std::cout 
+                << balance.userId 
+                << " : " 
+                << balance.amountInPaise / 100.0 
+                << std::endl;
+        }
 
-    for (const auto& balance: balances) {
-        std::cout 
-            << balance.userId 
-            << " : " 
-            << balance.amountInPaise / 100.0 
-            << std::endl;
-    }
+        SettlementCalculator settlementCalculator;
 
-    SettlementCalculator settlementCalculator;
+        auto settlements = settlementCalculator.simplify(balances);
 
-    auto settlements = settlementCalculator.simplify(balances);
+        std::cout << "SETTLEMENTS\n";
 
-    std::cout << "SETTLEMENTS\n";
-
-    for (const auto& settlement : settlements) {
+        for (const auto& settlement : settlements) {
+            std::cout
+                << settlement.fromUser
+                << " pays "
+                << settlement.toUser
+                << " : "
+                << settlement.amountInPaise / 100.0
+                << std::endl;
+        }
+    } catch (const ValidationException& ex) {
         std::cout
-            << settlement.fromUser
-            << " pays "
-            << settlement.toUser
-            << " : "
-            << settlement.amountInPaise / 100.0
-            << std::endl;
+        << "Validation Error: "
+        << ex.what()
+        << std::endl;
     }
 
+    // auto balances = calculator.calculate(expense);
     return 0;
 }

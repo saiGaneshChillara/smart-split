@@ -8,6 +8,11 @@
 class ExpenseCalculator {
 public:
     std::vector<Balance> calculate(const Expense& expense);
+
+private:
+    void validateExpense(
+        const Expense& expense
+    );
 };
 
 #endif

@@ -1,11 +1,37 @@
 #include <iostream>
 #include "ExpenseCalculator.h"
+#include "ValidationException.h"
 
 #include <unordered_map>
+
+void ExpenseCalculator::validateExpense(
+    const Expense& expense
+) {
+    long long toalExpenseAmount = 0;
+
+    for (const auto& item : expense.items) {
+        toalExpenseAmount += item.amountInPaise;
+    }
+
+    long long totalContributionAmount = 0;
+
+    for (const auto& contribution : expense.contributions) {
+        totalContributionAmount += contribution.amountPaidInPaise;
+    }
+
+    if (totalContributionAmount != toalExpenseAmount) {
+        throw ValidationException(
+            "Total contributions is " + std::to_string(totalContributionAmount / 100.0) 
+            + " but total expense is " + std::to_string(toalExpenseAmount / 100.0)
+        );
+    }
+}
 
 std::vector<Balance> ExpenseCalculator::calculate( 
     const Expense& expense
 ) {
+    validateExpense(expense);
+
     std::unordered_map<std::string, long long> balanacesMap;
 
     for (const auto& item: expense.items) {

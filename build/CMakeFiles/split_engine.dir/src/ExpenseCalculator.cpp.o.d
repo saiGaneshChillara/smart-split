@@ -206,6 +206,7 @@ CMakeFiles/split_engine.dir/src/ExpenseCalculator.cpp.o: \
  /home/user/smart-split/include/Settlement.h \
  /home/user/smart-split/include/Refund.h \
  /home/user/smart-split/include/Balance.h \
+ /home/user/smart-split/include/ValidationException.h \
  /nix/store/hx59pzhi1x2mfm1yjyg8rf3c9swa4nph-gcc-13.3.0/include/c++/13.3.0/unordered_map \
  /nix/store/hx59pzhi1x2mfm1yjyg8rf3c9swa4nph-gcc-13.3.0/include/c++/13.3.0/bits/unordered_map.h \
  /nix/store/hx59pzhi1x2mfm1yjyg8rf3c9swa4nph-gcc-13.3.0/include/c++/13.3.0/bits/hashtable.h \
