@@ -7,6 +7,7 @@ CMakeFiles/split_engine.dir/src/ExpenseCalculator.cpp.o: /home/user/smart-split/
   /home/user/smart-split/include/ExpenseCalculator.h \
   /home/user/smart-split/include/ExpenseItem.h \
   /home/user/smart-split/include/PaymentContribution.h \
+  /home/user/smart-split/include/Refund.h \
   /home/user/smart-split/include/Settlement.h \
   /nix/store/dc9s2cqvwslmx5lsfidnn60v9af044zw-glibc-2.40-66-dev/include/alloca.h \
   /nix/store/dc9s2cqvwslmx5lsfidnn60v9af044zw-glibc-2.40-66-dev/include/asm-generic/errno-base.h \
@@ -379,6 +380,7 @@ CMakeFiles/split_engine.dir/src/main.cpp.o: /home/user/smart-split/src/main.cpp 
   /home/user/smart-split/include/ExpenseCalculator.h \
   /home/user/smart-split/include/ExpenseItem.h \
   /home/user/smart-split/include/PaymentContribution.h \
+  /home/user/smart-split/include/Refund.h \
   /home/user/smart-split/include/Settlement.h \
   /home/user/smart-split/include/SettlementCalculator.h \
   /nix/store/dc9s2cqvwslmx5lsfidnn60v9af044zw-glibc-2.40-66-dev/include/alloca.h \
@@ -706,6 +708,8 @@ CMakeFiles/split_engine.dir/src/main.cpp.o: /home/user/smart-split/src/main.cpp 
 
 /nix/store/hx59pzhi1x2mfm1yjyg8rf3c9swa4nph-gcc-13.3.0/include/c++/13.3.0/bits/locale_classes.h:
 
+/nix/store/hx59pzhi1x2mfm1yjyg8rf3c9swa4nph-gcc-13.3.0/include/c++/13.3.0/bits/istream.tcc:
+
 /nix/store/dc9s2cqvwslmx5lsfidnn60v9af044zw-glibc-2.40-66-dev/include/bits/types/clockid_t.h:
 
 /nix/store/dc9s2cqvwslmx5lsfidnn60v9af044zw-glibc-2.40-66-dev/include/bits/stdio_lim.h:
@@ -736,7 +740,27 @@ CMakeFiles/split_engine.dir/src/main.cpp.o: /home/user/smart-split/src/main.cpp 
 
 /nix/store/dc9s2cqvwslmx5lsfidnn60v9af044zw-glibc-2.40-66-dev/include/bits/stdint-intn.h:
 
+/nix/store/hx59pzhi1x2mfm1yjyg8rf3c9swa4nph-gcc-13.3.0/include/c++/13.3.0/bits/memoryfwd.h:
+
+/nix/store/dc9s2cqvwslmx5lsfidnn60v9af044zw-glibc-2.40-66-dev/include/bits/struct_rwlock.h:
+
+/nix/store/dc9s2cqvwslmx5lsfidnn60v9af044zw-glibc-2.40-66-dev/include/bits/waitflags.h:
+
+/home/user/smart-split/src/ExpenseCalculator.cpp:
+
+/nix/store/dc9s2cqvwslmx5lsfidnn60v9af044zw-glibc-2.40-66-dev/include/ctype.h:
+
+/nix/store/hx59pzhi1x2mfm1yjyg8rf3c9swa4nph-gcc-13.3.0/include/c++/13.3.0/string_view:
+
+/nix/store/dc9s2cqvwslmx5lsfidnn60v9af044zw-glibc-2.40-66-dev/include/bits/stdlib.h:
+
+/nix/store/hx59pzhi1x2mfm1yjyg8rf3c9swa4nph-gcc-13.3.0/include/c++/13.3.0/bits/locale_classes.tcc:
+
+/nix/store/hx59pzhi1x2mfm1yjyg8rf3c9swa4nph-gcc-13.3.0/include/c++/13.3.0/bits/hashtable.h:
+
 /nix/store/dc9s2cqvwslmx5lsfidnn60v9af044zw-glibc-2.40-66-dev/include/bits/atomic_wide_counter.h:
+
+/home/user/smart-split/include/Refund.h:
 
 /home/user/smart-split/include/Expense.h:
 
@@ -755,10 +779,6 @@ CMakeFiles/split_engine.dir/src/main.cpp.o: /home/user/smart-split/src/main.cpp 
 /nix/store/dc9s2cqvwslmx5lsfidnn60v9af044zw-glibc-2.40-66-dev/include/bits/select2.h:
 
 /nix/store/dc9s2cqvwslmx5lsfidnn60v9af044zw-glibc-2.40-66-dev/include/pthread.h:
-
-/nix/store/hx59pzhi1x2mfm1yjyg8rf3c9swa4nph-gcc-13.3.0/include/c++/13.3.0/x86_64-unknown-linux-gnu/bits/cpu_defines.h:
-
-/nix/store/dc9s2cqvwslmx5lsfidnn60v9af044zw-glibc-2.40-66-dev/include/bits/types/mbstate_t.h:
 
 /nix/store/dc9s2cqvwslmx5lsfidnn60v9af044zw-glibc-2.40-66-dev/include/bits/types/__FILE.h:
 
@@ -790,12 +810,6 @@ CMakeFiles/split_engine.dir/src/main.cpp.o: /home/user/smart-split/src/main.cpp 
 
 /home/user/smart-split/include/ExpenseCalculator.h:
 
-/nix/store/hx59pzhi1x2mfm1yjyg8rf3c9swa4nph-gcc-13.3.0/include/c++/13.3.0/new:
-
-/nix/store/dc9s2cqvwslmx5lsfidnn60v9af044zw-glibc-2.40-66-dev/include/bits/timex.h:
-
-/nix/store/dc9s2cqvwslmx5lsfidnn60v9af044zw-glibc-2.40-66-dev/include/bits/byteswap.h:
-
 /nix/store/hx59pzhi1x2mfm1yjyg8rf3c9swa4nph-gcc-13.3.0/include/c++/13.3.0/bits/stl_algobase.h:
 
 /nix/store/dc9s2cqvwslmx5lsfidnn60v9af044zw-glibc-2.40-66-dev/include/alloca.h:
@@ -821,6 +835,12 @@ CMakeFiles/split_engine.dir/src/main.cpp.o: /home/user/smart-split/src/main.cpp 
 /nix/store/dc9s2cqvwslmx5lsfidnn60v9af044zw-glibc-2.40-66-dev/include/time.h:
 
 /nix/store/hx59pzhi1x2mfm1yjyg8rf3c9swa4nph-gcc-13.3.0/include/c++/13.3.0/bits/exception_ptr.h:
+
+/nix/store/hx59pzhi1x2mfm1yjyg8rf3c9swa4nph-gcc-13.3.0/include/c++/13.3.0/new:
+
+/nix/store/dc9s2cqvwslmx5lsfidnn60v9af044zw-glibc-2.40-66-dev/include/bits/timex.h:
+
+/nix/store/dc9s2cqvwslmx5lsfidnn60v9af044zw-glibc-2.40-66-dev/include/bits/byteswap.h:
 
 /nix/store/hx59pzhi1x2mfm1yjyg8rf3c9swa4nph-gcc-13.3.0/include/c++/13.3.0/ext/string_conversions.h:
 
@@ -854,23 +874,9 @@ CMakeFiles/split_engine.dir/src/main.cpp.o: /home/user/smart-split/src/main.cpp 
 
 /nix/store/dc9s2cqvwslmx5lsfidnn60v9af044zw-glibc-2.40-66-dev/include/gnu/stubs.h:
 
-/nix/store/hx59pzhi1x2mfm1yjyg8rf3c9swa4nph-gcc-13.3.0/include/c++/13.3.0/bits/memoryfwd.h:
+/nix/store/hx59pzhi1x2mfm1yjyg8rf3c9swa4nph-gcc-13.3.0/include/c++/13.3.0/x86_64-unknown-linux-gnu/bits/cpu_defines.h:
 
-/nix/store/dc9s2cqvwslmx5lsfidnn60v9af044zw-glibc-2.40-66-dev/include/bits/struct_rwlock.h:
-
-/nix/store/dc9s2cqvwslmx5lsfidnn60v9af044zw-glibc-2.40-66-dev/include/bits/waitflags.h:
-
-/home/user/smart-split/src/ExpenseCalculator.cpp:
-
-/nix/store/dc9s2cqvwslmx5lsfidnn60v9af044zw-glibc-2.40-66-dev/include/ctype.h:
-
-/nix/store/hx59pzhi1x2mfm1yjyg8rf3c9swa4nph-gcc-13.3.0/include/c++/13.3.0/string_view:
-
-/nix/store/dc9s2cqvwslmx5lsfidnn60v9af044zw-glibc-2.40-66-dev/include/bits/stdlib.h:
-
-/nix/store/hx59pzhi1x2mfm1yjyg8rf3c9swa4nph-gcc-13.3.0/include/c++/13.3.0/bits/locale_classes.tcc:
-
-/nix/store/hx59pzhi1x2mfm1yjyg8rf3c9swa4nph-gcc-13.3.0/include/c++/13.3.0/bits/hashtable.h:
+/nix/store/dc9s2cqvwslmx5lsfidnn60v9af044zw-glibc-2.40-66-dev/include/bits/types/mbstate_t.h:
 
 /nix/store/hx59pzhi1x2mfm1yjyg8rf3c9swa4nph-gcc-13.3.0/include/c++/13.3.0/bits/range_access.h:
 
@@ -1005,8 +1011,6 @@ CMakeFiles/split_engine.dir/src/main.cpp.o: /home/user/smart-split/src/main.cpp 
 /nix/store/hx59pzhi1x2mfm1yjyg8rf3c9swa4nph-gcc-13.3.0/include/c++/13.3.0/bits/exception.h:
 
 /nix/store/hx59pzhi1x2mfm1yjyg8rf3c9swa4nph-gcc-13.3.0/include/c++/13.3.0/bits/functexcept.h:
-
-/nix/store/hx59pzhi1x2mfm1yjyg8rf3c9swa4nph-gcc-13.3.0/include/c++/13.3.0/bits/istream.tcc:
 
 /nix/store/hx59pzhi1x2mfm1yjyg8rf3c9swa4nph-gcc-13.3.0/include/c++/13.3.0/iosfwd:
 

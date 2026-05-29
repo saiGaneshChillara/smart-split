@@ -25,6 +25,16 @@ std::vector<Balance> ExpenseCalculator::calculate(
         balanacesMap[settlement.toUser] -= settlement.amountInPaise;
     }
 
+    for (const auto& refund: expense.refunds) {
+        long long splitAmount = refund.amountInPaise / refund.participants.size();
+
+        balanacesMap[refund.refundedToUser] -= refund.amountInPaise;
+
+        for (const auto& participant : refund.participants) {
+            balanacesMap[participant] += splitAmount;
+        }
+    }
+
     std::vector<Balance> balances;
 
     for (const auto& entry : balanacesMap) {

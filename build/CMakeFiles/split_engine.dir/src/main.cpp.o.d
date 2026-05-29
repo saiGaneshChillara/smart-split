@@ -157,8 +157,12 @@ CMakeFiles/split_engine.dir/src/main.cpp.o: \
  /nix/store/hx59pzhi1x2mfm1yjyg8rf3c9swa4nph-gcc-13.3.0/include/c++/13.3.0/bits/basic_string.tcc \
  /home/user/smart-split/include/PaymentContribution.h \
  /home/user/smart-split/include/Settlement.h \
+ /home/user/smart-split/include/Refund.h \
  /home/user/smart-split/include/Balance.h \
  /home/user/smart-split/include/SettlementCalculator.h \
+ /home/user/smart-split/include/Refund.h \
+ /home/user/smart-split/include/PaymentContribution.h \
+ /home/user/smart-split/include/Expense.h \
  /nix/store/hx59pzhi1x2mfm1yjyg8rf3c9swa4nph-gcc-13.3.0/include/c++/13.3.0/iostream \
  /nix/store/hx59pzhi1x2mfm1yjyg8rf3c9swa4nph-gcc-13.3.0/include/c++/13.3.0/ostream \
  /nix/store/hx59pzhi1x2mfm1yjyg8rf3c9swa4nph-gcc-13.3.0/include/c++/13.3.0/ios \

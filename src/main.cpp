@@ -1,78 +1,62 @@
 #include "ExpenseCalculator.h"
 #include "SettlementCalculator.h"
+#include "Refund.h"
+#include "PaymentContribution.h"
+#include "Expense.h"
 #include <iostream>
 
 int main() {
-    ExpenseItem vegStarter;
+    ExpenseItem tripBooking;
 
-    vegStarter.title = "Veg Starter";
-    vegStarter.amountInPaise = 20000;
+    tripBooking.title = "Trip Booking";
+    tripBooking.amountInPaise = 400000;
+    tripBooking.participants = { "A", "B", "C", "D" };
 
-    vegStarter.participants = {"A", "B"};
+    PaymentContribution payment;
 
-    ExpenseItem chickenStarter;
+    payment.userId = "A";
+    payment.amountPaidInPaise = 400000;
 
-    chickenStarter.title = "Chicken wings";
-    chickenStarter.amountInPaise = 30000;
+    Refund refund;
 
-    chickenStarter.participants = {"C", "D"};
-
-    ExpenseItem sharedCharges;
-
-    sharedCharges.title = "Main course Water and GST";
-    sharedCharges.participants = { "A", "B", "C", "D" };
-    sharedCharges.amountInPaise = 40000;
-
-    PaymentContribution payment1;
-
-    payment1.userId = "A";
-    payment1.amountPaidInPaise = 50000;
-
-    PaymentContribution payment2;
-
-    payment2.userId = "B";
-    payment2.amountPaidInPaise = 40000;
+    refund.refundedToUser = "A";
+    refund.amountInPaise = 320000;
+    refund.participants = { "A", "B", "C", "D" };
 
     Expense expense;
 
-    expense.items.push_back(vegStarter);
-    expense.items.push_back(chickenStarter);
-    expense.items.push_back(sharedCharges);
-    
-    expense.contributions.push_back(payment1);
-    expense.contributions.push_back(payment2);
-
-    Settlement st;
-    st.fromUser = "C";
-    st.toUser = "A";
-    st.amountInPaise = 20000;
-
-    expense.settlements.push_back(st);
+    expense.items.push_back(tripBooking);
+    expense.contributions.push_back(payment);
+    expense.refunds.push_back(refund);
 
     ExpenseCalculator calculator;
 
     auto balances = calculator.calculate(expense);
 
+    std::cout << "BALANCES\n\n";
+
     for (const auto& balance: balances) {
         std::cout 
-            << balance.userId
-            << " : "
-            << balance.amountInPaise / 100.0
-            << "\n";
+            << balance.userId 
+            << " : " 
+            << balance.amountInPaise / 100.0 
+            << std::endl;
     }
 
     SettlementCalculator settlementCalculator;
 
     auto settlements = settlementCalculator.simplify(balances);
 
-    for (const auto& settlement: settlements) {
-        std::cout 
+    std::cout << "SETTLEMENTS\n";
+
+    for (const auto& settlement : settlements) {
+        std::cout
             << settlement.fromUser
             << " pays "
             << settlement.toUser
             << " : "
             << settlement.amountInPaise / 100.0
-            << "\n";
+            << std::endl;
     }
 
     return 0;
