@@ -155,6 +155,8 @@ CMakeFiles/split_engine.dir/src/main.cpp.o: \
  /nix/store/dc9s2cqvwslmx5lsfidnn60v9af044zw-glibc-2.40-66-dev/include/bits/types/error_t.h \
  /nix/store/hx59pzhi1x2mfm1yjyg8rf3c9swa4nph-gcc-13.3.0/include/c++/13.3.0/bits/charconv.h \
  /nix/store/hx59pzhi1x2mfm1yjyg8rf3c9swa4nph-gcc-13.3.0/include/c++/13.3.0/bits/basic_string.tcc \
+ /home/user/smart-split/include/ItemParticipant.h \
+ /home/user/smart-split/include/SplitType.h \
  /home/user/smart-split/include/PaymentContribution.h \
  /home/user/smart-split/include/Settlement.h \
  /home/user/smart-split/include/Refund.h \
@@ -170,6 +172,7 @@ CMakeFiles/split_engine.dir/src/main.cpp.o: \
  /nix/store/hx59pzhi1x2mfm1yjyg8rf3c9swa4nph-gcc-13.3.0/include/c++/13.3.0/bits/cxxabi_init_exception.h \
  /nix/store/hx59pzhi1x2mfm1yjyg8rf3c9swa4nph-gcc-13.3.0/include/c++/13.3.0/typeinfo \
  /nix/store/hx59pzhi1x2mfm1yjyg8rf3c9swa4nph-gcc-13.3.0/include/c++/13.3.0/bits/nested_exception.h \
+ /home/user/smart-split/include/SplitType.h \
  /nix/store/hx59pzhi1x2mfm1yjyg8rf3c9swa4nph-gcc-13.3.0/include/c++/13.3.0/iostream \
  /nix/store/hx59pzhi1x2mfm1yjyg8rf3c9swa4nph-gcc-13.3.0/include/c++/13.3.0/ostream \
  /nix/store/hx59pzhi1x2mfm1yjyg8rf3c9swa4nph-gcc-13.3.0/include/c++/13.3.0/ios \
