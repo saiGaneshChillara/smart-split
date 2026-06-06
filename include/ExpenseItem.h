@@ -4,13 +4,18 @@
 #include <string>
 #include <vector>
 
+#include "ItemParticipant.h"
+#include "SplitType.h"
+
 class ExpenseItem {
 public:
     std::string title;
 
     long long amountInPaise;
 
-    std::vector<std::string> participants;
+    SplitType splitType = SplitType::EQUAL;
+
+    std::vector<ItemParticipant> participants;
 };
 
 #endif

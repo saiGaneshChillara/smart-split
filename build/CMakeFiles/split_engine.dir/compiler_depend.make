@@ -6,9 +6,11 @@ CMakeFiles/split_engine.dir/src/ExpenseCalculator.cpp.o: /home/user/smart-split/
   /home/user/smart-split/include/Expense.h \
   /home/user/smart-split/include/ExpenseCalculator.h \
   /home/user/smart-split/include/ExpenseItem.h \
+  /home/user/smart-split/include/ItemParticipant.h \
   /home/user/smart-split/include/PaymentContribution.h \
   /home/user/smart-split/include/Refund.h \
   /home/user/smart-split/include/Settlement.h \
+  /home/user/smart-split/include/SplitType.h \
   /home/user/smart-split/include/ValidationException.h \
   /nix/store/dc9s2cqvwslmx5lsfidnn60v9af044zw-glibc-2.40-66-dev/include/alloca.h \
   /nix/store/dc9s2cqvwslmx5lsfidnn60v9af044zw-glibc-2.40-66-dev/include/asm-generic/errno-base.h \
@@ -380,10 +382,12 @@ CMakeFiles/split_engine.dir/src/main.cpp.o: /home/user/smart-split/src/main.cpp 
   /home/user/smart-split/include/Expense.h \
   /home/user/smart-split/include/ExpenseCalculator.h \
   /home/user/smart-split/include/ExpenseItem.h \
+  /home/user/smart-split/include/ItemParticipant.h \
   /home/user/smart-split/include/PaymentContribution.h \
   /home/user/smart-split/include/Refund.h \
   /home/user/smart-split/include/Settlement.h \
   /home/user/smart-split/include/SettlementCalculator.h \
+  /home/user/smart-split/include/SplitType.h \
   /home/user/smart-split/include/ValidationException.h \
   /nix/store/dc9s2cqvwslmx5lsfidnn60v9af044zw-glibc-2.40-66-dev/include/alloca.h \
   /nix/store/dc9s2cqvwslmx5lsfidnn60v9af044zw-glibc-2.40-66-dev/include/asm-generic/errno-base.h \
@@ -586,8 +590,6 @@ CMakeFiles/split_engine.dir/src/main.cpp.o: /home/user/smart-split/src/main.cpp 
   /nix/store/hx59pzhi1x2mfm1yjyg8rf3c9swa4nph-gcc-13.3.0/lib/gcc/x86_64-unknown-linux-gnu/13.3.0/include/stddef.h
 
 
-/home/user/smart-split/src/main.cpp:
-
 /home/user/smart-split/src/SettlementCalculator.cpp:
 
 /nix/store/hx59pzhi1x2mfm1yjyg8rf3c9swa4nph-gcc-13.3.0/lib/gcc/x86_64-unknown-linux-gnu/13.3.0/include/stddef.h:
@@ -714,6 +716,14 @@ CMakeFiles/split_engine.dir/src/main.cpp.o: /home/user/smart-split/src/main.cpp 
 
 /nix/store/hx59pzhi1x2mfm1yjyg8rf3c9swa4nph-gcc-13.3.0/include/c++/13.3.0/bits/ios_base.h:
 
+/nix/store/hx59pzhi1x2mfm1yjyg8rf3c9swa4nph-gcc-13.3.0/include/c++/13.3.0/iosfwd:
+
+/nix/store/hx59pzhi1x2mfm1yjyg8rf3c9swa4nph-gcc-13.3.0/include/c++/13.3.0/bits/stl_iterator_base_types.h:
+
+/nix/store/hx59pzhi1x2mfm1yjyg8rf3c9swa4nph-gcc-13.3.0/include/c++/13.3.0/bits/invoke.h:
+
+/nix/store/hx59pzhi1x2mfm1yjyg8rf3c9swa4nph-gcc-13.3.0/include/c++/13.3.0/bits/hashtable_policy.h:
+
 /nix/store/dc9s2cqvwslmx5lsfidnn60v9af044zw-glibc-2.40-66-dev/include/bits/types/clockid_t.h:
 
 /nix/store/dc9s2cqvwslmx5lsfidnn60v9af044zw-glibc-2.40-66-dev/include/bits/stdio_lim.h:
@@ -762,37 +772,11 @@ CMakeFiles/split_engine.dir/src/main.cpp.o: /home/user/smart-split/src/main.cpp 
 
 /nix/store/hx59pzhi1x2mfm1yjyg8rf3c9swa4nph-gcc-13.3.0/include/c++/13.3.0/bits/hashtable.h:
 
-/nix/store/dc9s2cqvwslmx5lsfidnn60v9af044zw-glibc-2.40-66-dev/include/bits/types/FILE.h:
+/nix/store/hx59pzhi1x2mfm1yjyg8rf3c9swa4nph-gcc-13.3.0/include/c++/13.3.0/type_traits:
 
-/nix/store/dc9s2cqvwslmx5lsfidnn60v9af044zw-glibc-2.40-66-dev/include/asm-generic/errno.h:
+/nix/store/dc9s2cqvwslmx5lsfidnn60v9af044zw-glibc-2.40-66-dev/include/bits/select-decl.h:
 
-/nix/store/dc9s2cqvwslmx5lsfidnn60v9af044zw-glibc-2.40-66-dev/include/bits/cpu-set.h:
-
-/nix/store/hx59pzhi1x2mfm1yjyg8rf3c9swa4nph-gcc-13.3.0/include/c++/13.3.0/bits/stl_bvector.h:
-
-/nix/store/dc9s2cqvwslmx5lsfidnn60v9af044zw-glibc-2.40-66-dev/include/bits/pthreadtypes.h:
-
-/nix/store/dc9s2cqvwslmx5lsfidnn60v9af044zw-glibc-2.40-66-dev/include/bits/types.h:
-
-/nix/store/dc9s2cqvwslmx5lsfidnn60v9af044zw-glibc-2.40-66-dev/include/bits/select2.h:
-
-/nix/store/dc9s2cqvwslmx5lsfidnn60v9af044zw-glibc-2.40-66-dev/include/pthread.h:
-
-/nix/store/dc9s2cqvwslmx5lsfidnn60v9af044zw-glibc-2.40-66-dev/include/bits/types/__FILE.h:
-
-/nix/store/hx59pzhi1x2mfm1yjyg8rf3c9swa4nph-gcc-13.3.0/include/c++/13.3.0/bits/stringfwd.h:
-
-/home/user/smart-split/include/PaymentContribution.h:
-
-/nix/store/dc9s2cqvwslmx5lsfidnn60v9af044zw-glibc-2.40-66-dev/include/bits/pthread_stack_min-dynamic.h:
-
-/nix/store/dc9s2cqvwslmx5lsfidnn60v9af044zw-glibc-2.40-66-dev/include/bits/wchar2-decl.h:
-
-/nix/store/dc9s2cqvwslmx5lsfidnn60v9af044zw-glibc-2.40-66-dev/include/bits/uintn-identity.h:
-
-/nix/store/hx59pzhi1x2mfm1yjyg8rf3c9swa4nph-gcc-13.3.0/include/c++/13.3.0/ext/type_traits.h:
-
-/nix/store/dc9s2cqvwslmx5lsfidnn60v9af044zw-glibc-2.40-66-dev/include/stdio.h:
+/nix/store/dc9s2cqvwslmx5lsfidnn60v9af044zw-glibc-2.40-66-dev/include/gnu/stubs.h:
 
 /nix/store/hx59pzhi1x2mfm1yjyg8rf3c9swa4nph-gcc-13.3.0/include/c++/13.3.0/typeinfo:
 
@@ -813,6 +797,32 @@ CMakeFiles/split_engine.dir/src/main.cpp.o: /home/user/smart-split/src/main.cpp 
 /nix/store/dc9s2cqvwslmx5lsfidnn60v9af044zw-glibc-2.40-66-dev/include/bits/setjmp.h:
 
 /nix/store/hx59pzhi1x2mfm1yjyg8rf3c9swa4nph-gcc-13.3.0/include/c++/13.3.0/bits/basic_ios.h:
+
+/nix/store/hx59pzhi1x2mfm1yjyg8rf3c9swa4nph-gcc-13.3.0/include/c++/13.3.0/bits/stringfwd.h:
+
+/home/user/smart-split/include/PaymentContribution.h:
+
+/nix/store/dc9s2cqvwslmx5lsfidnn60v9af044zw-glibc-2.40-66-dev/include/bits/types/__FILE.h:
+
+/nix/store/dc9s2cqvwslmx5lsfidnn60v9af044zw-glibc-2.40-66-dev/include/bits/pthread_stack_min-dynamic.h:
+
+/home/user/smart-split/src/main.cpp:
+
+/home/user/smart-split/include/SplitType.h:
+
+/nix/store/dc9s2cqvwslmx5lsfidnn60v9af044zw-glibc-2.40-66-dev/include/bits/wchar2-decl.h:
+
+/nix/store/dc9s2cqvwslmx5lsfidnn60v9af044zw-glibc-2.40-66-dev/include/bits/uintn-identity.h:
+
+/nix/store/hx59pzhi1x2mfm1yjyg8rf3c9swa4nph-gcc-13.3.0/include/c++/13.3.0/ext/type_traits.h:
+
+/nix/store/dc9s2cqvwslmx5lsfidnn60v9af044zw-glibc-2.40-66-dev/include/stdio.h:
+
+/home/user/smart-split/include/ItemParticipant.h:
+
+/nix/store/hx59pzhi1x2mfm1yjyg8rf3c9swa4nph-gcc-13.3.0/include/c++/13.3.0/new:
+
+/nix/store/dc9s2cqvwslmx5lsfidnn60v9af044zw-glibc-2.40-66-dev/include/bits/timex.h:
 
 /home/user/smart-split/include/ExpenseCalculator.h:
 
@@ -840,11 +850,23 @@ CMakeFiles/split_engine.dir/src/main.cpp.o: /home/user/smart-split/src/main.cpp 
 
 /nix/store/hx59pzhi1x2mfm1yjyg8rf3c9swa4nph-gcc-13.3.0/include/c++/13.3.0/bits/exception_ptr.h:
 
+/nix/store/dc9s2cqvwslmx5lsfidnn60v9af044zw-glibc-2.40-66-dev/include/asm-generic/errno.h:
+
+/nix/store/dc9s2cqvwslmx5lsfidnn60v9af044zw-glibc-2.40-66-dev/include/bits/types/FILE.h:
+
+/nix/store/dc9s2cqvwslmx5lsfidnn60v9af044zw-glibc-2.40-66-dev/include/bits/cpu-set.h:
+
+/nix/store/hx59pzhi1x2mfm1yjyg8rf3c9swa4nph-gcc-13.3.0/include/c++/13.3.0/bits/stl_bvector.h:
+
+/nix/store/dc9s2cqvwslmx5lsfidnn60v9af044zw-glibc-2.40-66-dev/include/bits/pthreadtypes.h:
+
 /nix/store/dc9s2cqvwslmx5lsfidnn60v9af044zw-glibc-2.40-66-dev/include/bits/locale.h:
 
-/nix/store/hx59pzhi1x2mfm1yjyg8rf3c9swa4nph-gcc-13.3.0/include/c++/13.3.0/new:
+/nix/store/dc9s2cqvwslmx5lsfidnn60v9af044zw-glibc-2.40-66-dev/include/bits/types.h:
 
-/nix/store/dc9s2cqvwslmx5lsfidnn60v9af044zw-glibc-2.40-66-dev/include/bits/timex.h:
+/nix/store/dc9s2cqvwslmx5lsfidnn60v9af044zw-glibc-2.40-66-dev/include/bits/select2.h:
+
+/nix/store/dc9s2cqvwslmx5lsfidnn60v9af044zw-glibc-2.40-66-dev/include/pthread.h:
 
 /nix/store/dc9s2cqvwslmx5lsfidnn60v9af044zw-glibc-2.40-66-dev/include/bits/byteswap.h:
 
@@ -858,10 +880,6 @@ CMakeFiles/split_engine.dir/src/main.cpp.o: /home/user/smart-split/src/main.cpp 
 
 /nix/store/dc9s2cqvwslmx5lsfidnn60v9af044zw-glibc-2.40-66-dev/include/sys/types.h:
 
-/nix/store/dc9s2cqvwslmx5lsfidnn60v9af044zw-glibc-2.40-66-dev/include/bits/types/cookie_io_functions_t.h:
-
-/nix/store/dc9s2cqvwslmx5lsfidnn60v9af044zw-glibc-2.40-66-dev/include/sys/select.h:
-
 /nix/store/hx59pzhi1x2mfm1yjyg8rf3c9swa4nph-gcc-13.3.0/include/c++/13.3.0/bit:
 
 /nix/store/dc9s2cqvwslmx5lsfidnn60v9af044zw-glibc-2.40-66-dev/include/bits/types/__sigset_t.h:
@@ -874,11 +892,9 @@ CMakeFiles/split_engine.dir/src/main.cpp.o: /home/user/smart-split/src/main.cpp 
 
 /nix/store/dc9s2cqvwslmx5lsfidnn60v9af044zw-glibc-2.40-66-dev/include/bits/types/__fpos64_t.h:
 
-/nix/store/hx59pzhi1x2mfm1yjyg8rf3c9swa4nph-gcc-13.3.0/include/c++/13.3.0/type_traits:
+/nix/store/dc9s2cqvwslmx5lsfidnn60v9af044zw-glibc-2.40-66-dev/include/bits/types/cookie_io_functions_t.h:
 
-/nix/store/dc9s2cqvwslmx5lsfidnn60v9af044zw-glibc-2.40-66-dev/include/bits/select-decl.h:
-
-/nix/store/dc9s2cqvwslmx5lsfidnn60v9af044zw-glibc-2.40-66-dev/include/gnu/stubs.h:
+/nix/store/dc9s2cqvwslmx5lsfidnn60v9af044zw-glibc-2.40-66-dev/include/sys/select.h:
 
 /nix/store/hx59pzhi1x2mfm1yjyg8rf3c9swa4nph-gcc-13.3.0/include/c++/13.3.0/x86_64-unknown-linux-gnu/bits/cpu_defines.h:
 
@@ -976,9 +992,9 @@ CMakeFiles/split_engine.dir/src/main.cpp.o: /home/user/smart-split/src/main.cpp 
 
 /nix/store/dc9s2cqvwslmx5lsfidnn60v9af044zw-glibc-2.40-66-dev/include/bits/floatn-common.h:
 
-/nix/store/dc9s2cqvwslmx5lsfidnn60v9af044zw-glibc-2.40-66-dev/include/bits/pthreadtypes-arch.h:
-
 /nix/store/dc9s2cqvwslmx5lsfidnn60v9af044zw-glibc-2.40-66-dev/include/bits/types/locale_t.h:
+
+/nix/store/dc9s2cqvwslmx5lsfidnn60v9af044zw-glibc-2.40-66-dev/include/bits/pthreadtypes-arch.h:
 
 /nix/store/hx59pzhi1x2mfm1yjyg8rf3c9swa4nph-gcc-13.3.0/include/c++/13.3.0/bits/char_traits.h:
 
@@ -998,8 +1014,6 @@ CMakeFiles/split_engine.dir/src/main.cpp.o: /home/user/smart-split/src/main.cpp 
 
 /nix/store/hx59pzhi1x2mfm1yjyg8rf3c9swa4nph-gcc-13.3.0/include/c++/13.3.0/bits/basic_string.tcc:
 
-/nix/store/hx59pzhi1x2mfm1yjyg8rf3c9swa4nph-gcc-13.3.0/include/c++/13.3.0/bits/hashtable_policy.h:
-
 /nix/store/hx59pzhi1x2mfm1yjyg8rf3c9swa4nph-gcc-13.3.0/include/c++/13.3.0/bits/cxxabi_forced.h:
 
 /nix/store/dc9s2cqvwslmx5lsfidnn60v9af044zw-glibc-2.40-66-dev/include/bits/typesizes.h:
@@ -1017,9 +1031,3 @@ CMakeFiles/split_engine.dir/src/main.cpp.o: /home/user/smart-split/src/main.cpp 
 /nix/store/hx59pzhi1x2mfm1yjyg8rf3c9swa4nph-gcc-13.3.0/include/c++/13.3.0/bits/exception.h:
 
 /nix/store/hx59pzhi1x2mfm1yjyg8rf3c9swa4nph-gcc-13.3.0/include/c++/13.3.0/bits/functexcept.h:
-
-/nix/store/hx59pzhi1x2mfm1yjyg8rf3c9swa4nph-gcc-13.3.0/include/c++/13.3.0/iosfwd:
-
-/nix/store/hx59pzhi1x2mfm1yjyg8rf3c9swa4nph-gcc-13.3.0/include/c++/13.3.0/bits/stl_iterator_base_types.h:
-
-/nix/store/hx59pzhi1x2mfm1yjyg8rf3c9swa4nph-gcc-13.3.0/include/c++/13.3.0/bits/invoke.h:
